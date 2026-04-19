@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>My Portfolio</title>
+    <link>https://example.com/</link>
+    <description>Notes on tools, formatting, and types.</description>
+    <language>en-us</language>
+    <atom:link href="https://example.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Motion-First Editing: What Modal Actually Buys You</title>
+      <link>https://example.com/posts/vim.html</link>
+      <guid>https://example.com/posts/vim.html</guid>
+      <pubDate>Sat, 28 Mar 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Hard Tabs, Soft Opinions</title>
+      <link>https://example.com/posts/spaces-tabs.html</link>
+      <guid>https://example.com/posts/spaces-tabs.html</guid>
+      <pubDate>Sat, 14 Mar 2026 12:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Let the Typechecker Interrupt You Early</title>
+      <link>https://example.com/posts/static-typing.html</link>
+      <guid>https://example.com/posts/static-typing.html</guid>
+      <pubDate>Thu, 26 Feb 2026 12:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
